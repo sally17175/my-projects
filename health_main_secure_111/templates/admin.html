@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Health - Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo"> Secure Health</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="{{ url_for('admin') }}"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a class="nav-link" href="{{ url_for('logout') }}"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2>Welcome, {{ full_name }}</h2>
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% endif %}
+
+        <div class="card mb-4">
+            <h3>Add User</h3>
+            <form method="POST" action="{{ url_for('add_user') }}">
+                <div class="form-group mb-3">
+                    <label for="username" class="form-label">Username</label>
+                    <input type="text" name="username" id="username" class="form-control" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" name="password" id="password" class="form-control" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="full_name" class="form-label">Full Name</label>
+                    <input type="text" name="full_name" id="full_name" class="form-control" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" name="email" id="email" class="form-control" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="phone" class="form-label">Phone</label>
+                    <input type="text" name="phone" id="phone" class="form-control" required>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="role" class="form-label">Role</label>
+                    <select name="role" id="role" class="form-control" required>
+                        <option value="admin">Admin</option>
+                        <option value="doctor">Doctor</option>
+                        <option value="patient">Patient</option>
+                    </select>
+                </div>
+                <div class="form-group mb-3" id="specialty-field" style="display: none;">
+                    <label for="specialty" class="form-label">Specialty</label>
+                    <input type="text" name="specialty" id="specialty" class="form-control" placeholder="e.g., Cardiology, Neurology">
+                </div>
+                <div id="schedules-field" style="display: none;">
+                    <h5>Doctor Schedules</h5>
+                    <div id="schedule-entries">
+                        <div class="schedule-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <label for="schedule_day_0" class="form-label">Day</label>
+                                    <select name="schedule_day[]" id="schedule_day_0" class="form-control">
+                                        <option value="">Select Day</option>
+                                        <option value="Monday">Monday</option>
+                                        <option value="Tuesday">Tuesday</option>
+                                        <option value="Wednesday">Wednesday</option>
+                                        <option value="Thursday">Thursday</option>
+                                        <option value="Friday">Friday</option>
+                                        <option value="Saturday">Saturday</option>
+                                        <option value="Sunday">Sunday</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="start_time_0" class="form-label">Start Time</label>
+                                    <input type="time" name="start_time[]" id="start_time_0" class="form-control">
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="end_time_0" class="form-label">End Time</label>
+                                    <input type="time" name="end_time[]" id="end_time_0" class="form-control">
+                                </div>
+                                <div class="col-md-2 d-flex align-items-end">
+                                    <button type="button" class="btn btn-danger btn-sm remove-schedule">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary mb-3" id="add-schedule">Add Schedule</button>
+                </div>
+                <button type="submit" class="btn btn-primary">Add User</button>
+            </form>
+        </div>
+
+        <div class="card mb-4">
+            <h3>Users</h3>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Username</th>
+                        <th>Full Name</th>
+                        <th>Role</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for user in users %}
+                    <tr>
+                        <td>{{ user.id }}</td>
+                        <td>{{ user.username }}</td>
+                        <td>{{ user.full_name }}</td>
+                        <td>{{ user.role }}</td>
+                        <td>{{ user.email }}</td>
+                        <td>{{ user.phone }}</td>
+                        <td>{{ 'Active' if user.is_active else 'Disabled' }}</td>
+                        <td>
+                            {% if user.is_active %}
+                                <a href="{{ url_for('toggle_user', id=user.id, action='disable') }}" class="btn btn-danger btn-sm">Disable</a>
+                            {% else %}
+                                <a href="{{ url_for('toggle_user', id=user.id, action='enable') }}" class="btn btn-success btn-sm">Enable</a>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card mb-4">
+            <h3>Session Durations</h3>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Login Time</th>
+                        <th>Logout Time</th>
+                        <th>Duration (Minutes)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for session in session_durations %}
+                    <tr>
+                        <td>{{ session.full_name }}</td>
+                        <td>{{ session.login_time }}</td>
+                        <td>{{ session.logout_time }}</td>
+                        <td>{{ session.session_duration_minutes }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card mb-4">
+            <h3>Appointments</h3>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Patient</th>
+                        <th>Doctor</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for appt in appointments %}
+                    <tr>
+                        <td>{{ appt.id }}</td>
+                        <td>{{ appt.patient_name }}</td>
+                        <td>{{ appt.doctor_name }}</td>
+                        <td>{{ appt.appointment_date }}</td>
+                        <td>{{ appt.status }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card mb-4">
+            <h3>Activity Logs</h3>
+            <a href="{{ url_for('admin', export_logs='true') }}" class="btn btn-primary mb-3">Export All Logs</a>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>User</th>
+                        <th>Action</th>
+                        <th>Type</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for log in logs %}
+                    <tr>
+                        <td>{{ log.id }}</td>
+                        <td>{{ log.full_name or 'N/A' }}</td>
+                        <td>{{ log.action }}</td>
+                        <td>{{ log.action_type or 'N/A' }}</td>
+                        <td>{{ log.created_at }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card mb-4">
+            <h3>Permission Change Logs</h3>
+            <a href="{{ url_for('admin', export_perm_logs='true') }}" class="btn btn-primary mb-3">Export Permission Logs</a>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>User</th>
+                        <th>Action</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for log in perm_logs %}
+                    <tr>
+                        <td>{{ log.id }}</td>
+                        <td>{{ log.full_name or 'N/A' }}</td>
+                        <td>{{ log.action }}</td>
+                        <td>{{ log.created_at }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            // إظهار/إخفاء حقل التخصص وحقول المواعيد بناءً على الدور
+            $('#role').change(function() {
+                if ($(this).val() === 'doctor') {
+                    $('#specialty-field').show();
+                    $('#schedules-field').show();
+                } else {
+                    $('#specialty-field').hide();
+                    $('#schedules-field').hide();
+                }
+            });
+
+            // إضافة حقل موعد جديد
+            let scheduleCount = 0;
+            $('#add-schedule').click(function() {
+                scheduleCount++;
+                const newSchedule = `
+                    <div class="schedule-entry mb-3">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <label for="schedule_day_${scheduleCount}" class="form-label">Day</label>
+                                <select name="schedule_day[]" id="schedule_day_${scheduleCount}" class="form-control">
+                                    <option value="">Select Day</option>
+                                    <option value="Monday">Monday</option>
+                                    <option value="Tuesday">Tuesday</option>
+                                    <option value="Wednesday">Wednesday</option>
+                                    <option value="Thursday">Thursday</option>
+                                    <option value="Friday">Friday</option>
+                                    <option value="Saturday">Saturday</option>
+                                    <option value="Sunday">Sunday</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="start_time_${scheduleCount}" class="form-label">Start Time</label>
+                                <input type="time" name="start_time[]" id="start_time_${scheduleCount}" class="form-control">
+                            </div>
+                            <div class="col-md-3">
+                                <label for="end_time_${scheduleCount}" class="form-label">End Time</label>
+                                <input type="time" name="end_time[]" id="end_time_${scheduleCount}" class="form-control">
+                            </div>
+                            <div class="col-md-2 d-flex align-items-end">
+                                <button type="button" class="btn btn-danger btn-sm remove-schedule">Remove</button>
+                            </div>
+                        </div>
+                    </div>`;
+                $('#schedule-entries').append(newSchedule);
+            });
+
+            // إزالة حقل موعد
+            $(document).on('click', '.remove-schedule', function() {
+                $(this).closest('.schedule-entry').remove();
+            });
+        });
+    </script>
+</body>
+</html>

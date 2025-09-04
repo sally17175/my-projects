@@ -1,0 +1,738 @@
+2025-05-25 11:17:02,535 WARNING:  * Debugger is active!
+2025-05-25 11:17:02,535 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:18:37,491 INFO: 127.0.0.1 - - [25/May/2025 11:18:37] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 11:18:37,641 INFO: 127.0.0.1 - - [25/May/2025 11:18:37] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 11:18:37,648 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:18:37,648 INFO: 127.0.0.1 - - [25/May/2025 11:18:37] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:18:37,667 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:18:37,671 INFO: 127.0.0.1 - - [25/May/2025 11:18:37] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:18:37,723 INFO: QR code request for username: admin11
+2025-05-25 11:18:37,815 INFO: Database connection successful
+2025-05-25 11:18:37,830 ERROR: Error generating QR code for admin11: 1054 (42S22): Unknown column 'totp_secret' in 'field list'
+2025-05-25 11:18:37,830 INFO: 127.0.0.1 - - [25/May/2025 11:18:37] "[35m[1mPOST /get_qr HTTP/1.1[0m" 500 -
+2025-05-25 11:22:18,960 INFO:  * Detected change in 'C:\\xampp\\htdocs\\health_main_secure_111\\main.py', reloading
+2025-05-25 11:22:19,875 WARNING:  * Debugger is active!
+2025-05-25 11:22:19,890 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:22:24,136 INFO: 127.0.0.1 - - [25/May/2025 11:22:24] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 11:22:24,217 INFO: 127.0.0.1 - - [25/May/2025 11:22:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:22:24,231 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:22:24,235 INFO: 127.0.0.1 - - [25/May/2025 11:22:24] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:22:24,235 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:22:24,235 INFO: 127.0.0.1 - - [25/May/2025 11:22:24] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:22:24,303 INFO: QR code request for username: admin11
+2025-05-25 11:22:24,386 INFO: Database connection successful
+2025-05-25 11:22:24,386 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:admin11?secret=F36U6ZVJQVNTBKP2&issuer=Secure%20Health
+2025-05-25 11:22:24,451 INFO: QR code generated successfully for admin11
+2025-05-25 11:22:24,451 INFO: 127.0.0.1 - - [25/May/2025 11:22:24] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 11:22:58,734 INFO: Admin/Doctor login attempt for username: admin11
+2025-05-25 11:22:58,740 INFO: Database connection successful
+2025-05-25 11:22:58,985 INFO: Admin/Doctor login successful for admin11
+2025-05-25 11:22:58,985 INFO: 127.0.0.1 - - [25/May/2025 11:22:58] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 11:22:58,985 INFO: Database connection successful
+2025-05-25 11:22:59,034 ERROR: Error loading admin page: Could not build url for endpoint 'my_qr'. Did you mean 'get_qr' instead?
+2025-05-25 11:22:59,034 INFO: 127.0.0.1 - - [25/May/2025 11:22:59] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-05-25 11:22:59,043 INFO: 127.0.0.1 - - [25/May/2025 11:22:59] "GET /admin_doctor_login?error=Error:+Could+not+build+url+for+endpoint+'my_qr'.+Did+you+mean+'get_qr'+instead? HTTP/1.1" 200 -
+2025-05-25 11:22:59,104 INFO: 127.0.0.1 - - [25/May/2025 11:22:59] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:22:59,106 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:22:59,109 INFO: 127.0.0.1 - - [25/May/2025 11:22:59] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:22:59,124 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:22:59,126 INFO: 127.0.0.1 - - [25/May/2025 11:22:59] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:23:50,281 INFO: QR code request for username: a
+2025-05-25 11:23:50,281 INFO: Database connection successful
+2025-05-25 11:23:50,281 WARNING: No user or TOTP secret found for username: a
+2025-05-25 11:23:50,281 INFO: 127.0.0.1 - - [25/May/2025 11:23:50] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:23:50,671 INFO: QR code request for username: ad
+2025-05-25 11:23:50,676 INFO: Database connection successful
+2025-05-25 11:23:50,676 WARNING: No user or TOTP secret found for username: ad
+2025-05-25 11:23:50,676 INFO: 127.0.0.1 - - [25/May/2025 11:23:50] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:23:51,269 INFO: QR code request for username: adm
+2025-05-25 11:23:51,269 INFO: Database connection successful
+2025-05-25 11:23:51,269 WARNING: No user or TOTP secret found for username: adm
+2025-05-25 11:23:51,269 INFO: 127.0.0.1 - - [25/May/2025 11:23:51] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:23:51,554 INFO: QR code request for username: admi
+2025-05-25 11:23:51,554 INFO: Database connection successful
+2025-05-25 11:23:51,554 WARNING: No user or TOTP secret found for username: admi
+2025-05-25 11:23:51,554 INFO: 127.0.0.1 - - [25/May/2025 11:23:51] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:23:51,968 INFO: QR code request for username: admin
+2025-05-25 11:23:51,968 INFO: Database connection successful
+2025-05-25 11:23:51,968 WARNING: No user or TOTP secret found for username: admin
+2025-05-25 11:23:51,968 INFO: 127.0.0.1 - - [25/May/2025 11:23:51] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:23:52,527 INFO: QR code request for username: admin1
+2025-05-25 11:23:52,532 INFO: Database connection successful
+2025-05-25 11:23:52,532 WARNING: No user or TOTP secret found for username: admin1
+2025-05-25 11:23:52,532 INFO: 127.0.0.1 - - [25/May/2025 11:23:52] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:23:52,740 INFO: QR code request for username: admin11
+2025-05-25 11:23:52,740 INFO: Database connection successful
+2025-05-25 11:23:52,740 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:admin11?secret=F36U6ZVJQVNTBKP2&issuer=Secure%20Health
+2025-05-25 11:23:52,778 INFO: QR code generated successfully for admin11
+2025-05-25 11:23:52,778 INFO: 127.0.0.1 - - [25/May/2025 11:23:52] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 11:24:05,912 INFO: Admin/Doctor login attempt for username: admin11
+2025-05-25 11:24:05,912 INFO: Database connection successful
+2025-05-25 11:24:05,918 INFO: Admin/Doctor login successful for admin11
+2025-05-25 11:24:05,922 INFO: 127.0.0.1 - - [25/May/2025 11:24:05] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 11:24:05,946 INFO: Database connection successful
+2025-05-25 11:24:05,946 ERROR: Error loading admin page: Could not build url for endpoint 'my_qr'. Did you mean 'get_qr' instead?
+2025-05-25 11:24:05,946 INFO: 127.0.0.1 - - [25/May/2025 11:24:05] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-05-25 11:24:05,987 INFO: 127.0.0.1 - - [25/May/2025 11:24:05] "GET /admin_doctor_login?error=Error:+Could+not+build+url+for+endpoint+'my_qr'.+Did+you+mean+'get_qr'+instead? HTTP/1.1" 200 -
+2025-05-25 11:24:06,055 INFO: 127.0.0.1 - - [25/May/2025 11:24:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:24:06,055 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:24:06,055 INFO: 127.0.0.1 - - [25/May/2025 11:24:06] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:24:06,065 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:24:06,078 INFO: 127.0.0.1 - - [25/May/2025 11:24:06] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:27:04,752 INFO: 127.0.0.1 - - [25/May/2025 11:27:04] "GET /admin_doctor_login?error=Error:+Could+not+build+url+for+endpoint+'my_qr'.+Did+you+mean+'get_qr'+instead? HTTP/1.1" 200 -
+2025-05-25 11:27:04,812 INFO: 127.0.0.1 - - [25/May/2025 11:27:04] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:27:04,818 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:27:04,820 INFO: 127.0.0.1 - - [25/May/2025 11:27:04] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:27:04,826 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:27:04,826 INFO: 127.0.0.1 - - [25/May/2025 11:27:04] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:27:07,030 INFO: 127.0.0.1 - - [25/May/2025 11:27:07] "GET /admin_doctor_login?error=Error:+Could+not+build+url+for+endpoint+'my_qr'.+Did+you+mean+'get_qr'+instead? HTTP/1.1" 200 -
+2025-05-25 11:27:07,053 INFO: 127.0.0.1 - - [25/May/2025 11:27:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:27:07,058 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:27:07,060 INFO: 127.0.0.1 - - [25/May/2025 11:27:07] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:27:07,079 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:27:07,079 INFO: 127.0.0.1 - - [25/May/2025 11:27:07] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:33:58,979 INFO:  * Detected change in 'C:\\xampp\\htdocs\\health_main_secure_111\\main.py', reloading
+2025-05-25 11:34:00,028 WARNING:  * Debugger is active!
+2025-05-25 11:34:00,028 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:37:23,042 INFO: 127.0.0.1 - - [25/May/2025 11:37:23] "GET / HTTP/1.1" 200 -
+2025-05-25 11:37:23,154 INFO: 127.0.0.1 - - [25/May/2025 11:37:23] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 11:37:23,165 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:37:23,175 INFO: 127.0.0.1 - - [25/May/2025 11:37:23] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:37:23,175 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:37:23,179 INFO: 127.0.0.1 - - [25/May/2025 11:37:23] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:37:28,783 INFO: 127.0.0.1 - - [25/May/2025 11:37:28] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 11:37:28,837 INFO: 127.0.0.1 - - [25/May/2025 11:37:28] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:37:28,840 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:37:28,841 INFO: 127.0.0.1 - - [25/May/2025 11:37:28] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:37:28,863 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:37:28,864 INFO: 127.0.0.1 - - [25/May/2025 11:37:28] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:37:35,259 INFO: QR code request for username: a
+2025-05-25 11:37:35,331 INFO: Database connection successful
+2025-05-25 11:37:35,331 WARNING: No user or TOTP secret found for username: a
+2025-05-25 11:37:35,331 INFO: 127.0.0.1 - - [25/May/2025 11:37:35] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:37:35,598 INFO: QR code request for username: ad
+2025-05-25 11:37:35,598 INFO: Database connection successful
+2025-05-25 11:37:35,598 WARNING: No user or TOTP secret found for username: ad
+2025-05-25 11:37:35,598 INFO: 127.0.0.1 - - [25/May/2025 11:37:35] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:37:36,124 INFO: QR code request for username: adm
+2025-05-25 11:37:36,139 INFO: Database connection successful
+2025-05-25 11:37:36,139 WARNING: No user or TOTP secret found for username: adm
+2025-05-25 11:37:36,139 INFO: 127.0.0.1 - - [25/May/2025 11:37:36] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:37:36,395 INFO: QR code request for username: admi
+2025-05-25 11:37:36,395 INFO: Database connection successful
+2025-05-25 11:37:36,395 WARNING: No user or TOTP secret found for username: admi
+2025-05-25 11:37:36,395 INFO: 127.0.0.1 - - [25/May/2025 11:37:36] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:37:36,677 INFO: QR code request for username: admin
+2025-05-25 11:37:36,677 INFO: Database connection successful
+2025-05-25 11:37:36,677 WARNING: No user or TOTP secret found for username: admin
+2025-05-25 11:37:36,677 INFO: 127.0.0.1 - - [25/May/2025 11:37:36] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:37:37,400 INFO: QR code request for username: admin1
+2025-05-25 11:37:37,402 INFO: Database connection successful
+2025-05-25 11:37:37,402 WARNING: No user or TOTP secret found for username: admin1
+2025-05-25 11:37:37,402 INFO: 127.0.0.1 - - [25/May/2025 11:37:37] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:37:37,643 INFO: QR code request for username: admin11
+2025-05-25 11:37:37,643 INFO: Database connection successful
+2025-05-25 11:37:37,643 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:admin11?secret=F36U6ZVJQVNTBKP2&issuer=Secure%20Health
+2025-05-25 11:37:37,690 INFO: QR code generated successfully for admin11
+2025-05-25 11:37:37,690 INFO: 127.0.0.1 - - [25/May/2025 11:37:37] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 11:37:56,604 INFO: Admin/Doctor login attempt for username: admin11
+2025-05-25 11:37:56,604 INFO: Database connection successful
+2025-05-25 11:37:56,826 INFO: Admin/Doctor login successful for admin11
+2025-05-25 11:37:56,826 INFO: 127.0.0.1 - - [25/May/2025 11:37:56] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 11:37:56,854 INFO: Database connection successful
+2025-05-25 11:37:56,870 INFO: 127.0.0.1 - - [25/May/2025 11:37:56] "GET /admin HTTP/1.1" 200 -
+2025-05-25 11:37:56,939 INFO: 127.0.0.1 - - [25/May/2025 11:37:56] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 11:37:56,944 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:37:56,945 INFO: 127.0.0.1 - - [25/May/2025 11:37:56] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:37:56,953 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:37:56,953 INFO: 127.0.0.1 - - [25/May/2025 11:37:56] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:40:33,749 INFO: Database connection successful
+2025-05-25 11:40:33,749 INFO: User ali added by admin
+2025-05-25 11:40:33,749 INFO: 127.0.0.1 - - [25/May/2025 11:40:33] "[32mPOST /add_user HTTP/1.1[0m" 302 -
+2025-05-25 11:40:33,767 INFO: Database connection successful
+2025-05-25 11:40:33,783 INFO: 127.0.0.1 - - [25/May/2025 11:40:33] "GET /admin HTTP/1.1" 200 -
+2025-05-25 11:40:33,852 INFO: 127.0.0.1 - - [25/May/2025 11:40:33] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 11:40:33,874 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:40:33,874 INFO: 127.0.0.1 - - [25/May/2025 11:40:33] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:40:33,907 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:40:33,907 INFO: 127.0.0.1 - - [25/May/2025 11:40:33] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:40:44,825 INFO: Database connection successful
+2025-05-25 11:40:44,839 INFO: User ID 1 logged out
+2025-05-25 11:40:44,839 INFO: 127.0.0.1 - - [25/May/2025 11:40:44] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-05-25 11:40:44,854 INFO: 127.0.0.1 - - [25/May/2025 11:40:44] "GET / HTTP/1.1" 200 -
+2025-05-25 11:40:44,935 INFO: 127.0.0.1 - - [25/May/2025 11:40:44] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:40:44,939 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:40:44,939 INFO: 127.0.0.1 - - [25/May/2025 11:40:44] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:40:44,959 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:40:44,961 INFO: 127.0.0.1 - - [25/May/2025 11:40:44] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:40:50,850 INFO: 127.0.0.1 - - [25/May/2025 11:40:50] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 11:40:50,916 INFO: 127.0.0.1 - - [25/May/2025 11:40:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:40:50,920 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:40:50,921 INFO: 127.0.0.1 - - [25/May/2025 11:40:50] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:40:50,929 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:40:50,945 INFO: 127.0.0.1 - - [25/May/2025 11:40:50] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:41:04,419 INFO: QR code request for username: a
+2025-05-25 11:41:04,419 INFO: Database connection successful
+2025-05-25 11:41:04,419 WARNING: No user or TOTP secret found for username: a
+2025-05-25 11:41:04,419 INFO: 127.0.0.1 - - [25/May/2025 11:41:04] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:41:06,124 INFO: QR code request for username: ad
+2025-05-25 11:41:06,125 INFO: Database connection successful
+2025-05-25 11:41:06,125 WARNING: No user or TOTP secret found for username: ad
+2025-05-25 11:41:06,132 INFO: 127.0.0.1 - - [25/May/2025 11:41:06] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:41:06,463 INFO: QR code request for username: adm
+2025-05-25 11:41:06,463 INFO: Database connection successful
+2025-05-25 11:41:06,463 WARNING: No user or TOTP secret found for username: adm
+2025-05-25 11:41:06,463 INFO: 127.0.0.1 - - [25/May/2025 11:41:06] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:41:06,790 INFO: QR code request for username: admi
+2025-05-25 11:41:06,790 INFO: Database connection successful
+2025-05-25 11:41:06,798 WARNING: No user or TOTP secret found for username: admi
+2025-05-25 11:41:06,798 INFO: 127.0.0.1 - - [25/May/2025 11:41:06] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:41:07,033 INFO: QR code request for username: admin
+2025-05-25 11:41:07,033 INFO: Database connection successful
+2025-05-25 11:41:07,040 WARNING: No user or TOTP secret found for username: admin
+2025-05-25 11:41:07,041 INFO: 127.0.0.1 - - [25/May/2025 11:41:07] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:41:07,908 INFO: QR code request for username: admin1
+2025-05-25 11:41:07,908 INFO: Database connection successful
+2025-05-25 11:41:07,908 WARNING: No user or TOTP secret found for username: admin1
+2025-05-25 11:41:07,908 INFO: 127.0.0.1 - - [25/May/2025 11:41:07] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:41:08,473 INFO: QR code request for username: admin11
+2025-05-25 11:41:08,473 INFO: Database connection successful
+2025-05-25 11:41:08,473 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:admin11?secret=F36U6ZVJQVNTBKP2&issuer=Secure%20Health
+2025-05-25 11:41:08,505 INFO: QR code generated successfully for admin11
+2025-05-25 11:41:08,505 INFO: 127.0.0.1 - - [25/May/2025 11:41:08] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 11:41:25,900 INFO: Admin/Doctor login attempt for username: admin11
+2025-05-25 11:41:25,905 INFO: Database connection successful
+2025-05-25 11:41:25,906 INFO: Admin/Doctor login successful for admin11
+2025-05-25 11:41:25,912 INFO: 127.0.0.1 - - [25/May/2025 11:41:25] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 11:41:25,920 INFO: Database connection successful
+2025-05-25 11:41:25,937 INFO: 127.0.0.1 - - [25/May/2025 11:41:25] "GET /admin HTTP/1.1" 200 -
+2025-05-25 11:41:26,038 INFO: 127.0.0.1 - - [25/May/2025 11:41:26] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:41:26,045 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:41:26,047 INFO: 127.0.0.1 - - [25/May/2025 11:41:26] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:41:26,073 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:41:26,074 INFO: 127.0.0.1 - - [25/May/2025 11:41:26] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:42:14,005 INFO: Database connection successful
+2025-05-25 11:42:14,008 INFO: User hosam added by admin
+2025-05-25 11:42:14,008 INFO: 127.0.0.1 - - [25/May/2025 11:42:14] "[32mPOST /add_user HTTP/1.1[0m" 302 -
+2025-05-25 11:42:14,023 INFO: Database connection successful
+2025-05-25 11:42:14,034 INFO: 127.0.0.1 - - [25/May/2025 11:42:14] "GET /admin HTTP/1.1" 200 -
+2025-05-25 11:42:14,107 INFO: 127.0.0.1 - - [25/May/2025 11:42:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:42:14,107 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:14,120 INFO: 127.0.0.1 - - [25/May/2025 11:42:14] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:42:14,143 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:14,144 INFO: 127.0.0.1 - - [25/May/2025 11:42:14] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:42:17,934 INFO: Database connection successful
+2025-05-25 11:42:17,951 INFO: User ID 1 logged out
+2025-05-25 11:42:17,951 INFO: 127.0.0.1 - - [25/May/2025 11:42:17] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-05-25 11:42:17,963 INFO: 127.0.0.1 - - [25/May/2025 11:42:17] "GET / HTTP/1.1" 200 -
+2025-05-25 11:42:18,031 INFO: 127.0.0.1 - - [25/May/2025 11:42:18] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:42:18,037 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:18,040 INFO: 127.0.0.1 - - [25/May/2025 11:42:18] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:42:18,048 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:18,050 INFO: 127.0.0.1 - - [25/May/2025 11:42:18] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:42:24,318 INFO: 127.0.0.1 - - [25/May/2025 11:42:24] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 11:42:24,376 INFO: 127.0.0.1 - - [25/May/2025 11:42:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:42:24,381 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:24,382 INFO: 127.0.0.1 - - [25/May/2025 11:42:24] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:42:24,391 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:24,391 INFO: 127.0.0.1 - - [25/May/2025 11:42:24] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:42:26,600 INFO: QR code request for username: h
+2025-05-25 11:42:26,600 INFO: Database connection successful
+2025-05-25 11:42:26,600 WARNING: No user or TOTP secret found for username: h
+2025-05-25 11:42:26,600 INFO: 127.0.0.1 - - [25/May/2025 11:42:26] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:42:27,054 INFO: QR code request for username: ho
+2025-05-25 11:42:27,054 INFO: Database connection successful
+2025-05-25 11:42:27,054 WARNING: No user or TOTP secret found for username: ho
+2025-05-25 11:42:27,054 INFO: 127.0.0.1 - - [25/May/2025 11:42:27] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:42:27,292 INFO: QR code request for username: hos
+2025-05-25 11:42:27,295 INFO: Database connection successful
+2025-05-25 11:42:27,295 WARNING: No user or TOTP secret found for username: hos
+2025-05-25 11:42:27,295 INFO: 127.0.0.1 - - [25/May/2025 11:42:27] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:42:27,519 INFO: QR code request for username: hosa
+2025-05-25 11:42:27,523 INFO: Database connection successful
+2025-05-25 11:42:27,523 WARNING: No user or TOTP secret found for username: hosa
+2025-05-25 11:42:27,523 INFO: 127.0.0.1 - - [25/May/2025 11:42:27] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 11:42:27,919 INFO: QR code request for username: hosam
+2025-05-25 11:42:27,919 INFO: Database connection successful
+2025-05-25 11:42:27,919 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:hosam?secret=IELRWTL23AFXEYOIXR4BOZADYZQWZNKS&issuer=Secure%20Health
+2025-05-25 11:42:27,950 INFO: QR code generated successfully for hosam
+2025-05-25 11:42:27,950 INFO: 127.0.0.1 - - [25/May/2025 11:42:27] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 11:42:58,285 INFO: Admin/Doctor login attempt for username: hosam
+2025-05-25 11:42:58,288 INFO: Database connection successful
+2025-05-25 11:42:58,297 INFO: Admin/Doctor login successful for hosam
+2025-05-25 11:42:58,298 INFO: 127.0.0.1 - - [25/May/2025 11:42:58] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 11:42:58,313 INFO: Database connection successful
+2025-05-25 11:42:58,313 INFO: 127.0.0.1 - - [25/May/2025 11:42:58] "GET /admin HTTP/1.1" 200 -
+2025-05-25 11:42:58,415 INFO: 127.0.0.1 - - [25/May/2025 11:42:58] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:42:58,419 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:58,421 INFO: 127.0.0.1 - - [25/May/2025 11:42:58] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:42:58,448 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:58,448 INFO: 127.0.0.1 - - [25/May/2025 11:42:58] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:42:58,460 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:42:58,460 INFO: 127.0.0.1 - - [25/May/2025 11:42:58] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:44:00,334 INFO: Database connection successful
+2025-05-25 11:44:00,352 INFO: User laila added by admin
+2025-05-25 11:44:00,352 INFO: 127.0.0.1 - - [25/May/2025 11:44:00] "[32mPOST /add_user HTTP/1.1[0m" 302 -
+2025-05-25 11:44:00,366 INFO: Database connection successful
+2025-05-25 11:44:00,376 INFO: 127.0.0.1 - - [25/May/2025 11:44:00] "GET /admin HTTP/1.1" 200 -
+2025-05-25 11:44:00,434 INFO: 127.0.0.1 - - [25/May/2025 11:44:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:44:00,439 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:44:00,439 INFO: 127.0.0.1 - - [25/May/2025 11:44:00] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:44:00,463 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:44:00,463 INFO: 127.0.0.1 - - [25/May/2025 11:44:00] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:44:00,463 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:44:00,478 INFO: 127.0.0.1 - - [25/May/2025 11:44:00] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:44:06,387 INFO: Database connection successful
+2025-05-25 11:44:06,395 INFO: User ID 3 logged out
+2025-05-25 11:44:06,395 INFO: 127.0.0.1 - - [25/May/2025 11:44:06] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-05-25 11:44:06,424 INFO: 127.0.0.1 - - [25/May/2025 11:44:06] "GET / HTTP/1.1" 200 -
+2025-05-25 11:44:06,495 INFO: 127.0.0.1 - - [25/May/2025 11:44:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:44:06,502 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:44:06,506 INFO: 127.0.0.1 - - [25/May/2025 11:44:06] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:44:06,515 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:44:06,517 INFO: 127.0.0.1 - - [25/May/2025 11:44:06] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:44:20,811 INFO: Patient login attempt for username: laila
+2025-05-25 11:44:20,811 INFO: Database connection successful
+2025-05-25 11:44:20,832 INFO: Patient login successful for laila
+2025-05-25 11:44:20,832 INFO: 127.0.0.1 - - [25/May/2025 11:44:20] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-05-25 11:44:20,863 INFO: Database connection successful
+2025-05-25 11:44:20,866 ERROR: Error loading patient page: 1054 (42S22): Unknown column 'specialty' in 'field list'
+2025-05-25 11:44:20,867 INFO: 127.0.0.1 - - [25/May/2025 11:44:20] "[32mGET /patient HTTP/1.1[0m" 302 -
+2025-05-25 11:44:20,897 INFO: 127.0.0.1 - - [25/May/2025 11:44:20] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 11:44:20,997 INFO: 127.0.0.1 - - [25/May/2025 11:44:20] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:44:21,002 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:44:21,004 INFO: 127.0.0.1 - - [25/May/2025 11:44:21] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:44:21,026 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:44:21,026 INFO: 127.0.0.1 - - [25/May/2025 11:44:21] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:46:40,610 INFO: 127.0.0.1 - - [25/May/2025 11:46:40] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 11:46:40,665 INFO: 127.0.0.1 - - [25/May/2025 11:46:40] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:46:40,671 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:46:40,673 INFO: 127.0.0.1 - - [25/May/2025 11:46:40] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:46:40,678 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:46:40,678 INFO: 127.0.0.1 - - [25/May/2025 11:46:40] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:46:51,985 INFO: Patient login attempt for username: laila
+2025-05-25 11:46:56,040 ERROR: Database connection failed: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+2025-05-25 11:46:56,058 INFO: 127.0.0.1 - - [25/May/2025 11:46:56] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-05-25 11:46:56,102 INFO: 127.0.0.1 - - [25/May/2025 11:46:56] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-05-25 11:46:56,109 INFO: 127.0.0.1 - - [25/May/2025 11:46:56] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-05-25 11:46:56,125 INFO: 127.0.0.1 - - [25/May/2025 11:46:56] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=OOA8zpb8rn9FrDLXLyVD HTTP/1.1" 200 -
+2025-05-25 11:53:41,169 INFO: 127.0.0.1 - - [25/May/2025 11:53:41] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 11:53:41,204 INFO: 127.0.0.1 - - [25/May/2025 11:53:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:53:41,233 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:53:41,233 INFO: 127.0.0.1 - - [25/May/2025 11:53:41] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:53:41,233 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:53:41,233 INFO: 127.0.0.1 - - [25/May/2025 11:53:41] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:53:52,238 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on https://127.0.0.1:5000
+2025-05-25 11:53:52,238 INFO: [33mPress CTRL+C to quit[0m
+2025-05-25 11:53:52,239 INFO:  * Restarting with stat
+2025-05-25 11:53:52,990 WARNING:  * Debugger is active!
+2025-05-25 11:53:52,990 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:54:13,144 INFO: Patient login attempt for username: laila
+2025-05-25 11:54:13,240 INFO: Database connection successful
+2025-05-25 11:54:13,548 INFO: Patient login successful for laila
+2025-05-25 11:54:13,548 INFO: 127.0.0.1 - - [25/May/2025 11:54:13] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-05-25 11:54:13,558 INFO: Database connection successful
+2025-05-25 11:54:13,608 ERROR: Error loading patient page: 1054 (42S22): Unknown column 'specialty' in 'field list'
+2025-05-25 11:54:13,608 INFO: 127.0.0.1 - - [25/May/2025 11:54:13] "[32mGET /patient HTTP/1.1[0m" 302 -
+2025-05-25 11:54:13,631 INFO: 127.0.0.1 - - [25/May/2025 11:54:13] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 11:54:13,783 INFO: 127.0.0.1 - - [25/May/2025 11:54:13] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:54:13,783 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:54:13,788 INFO: 127.0.0.1 - - [25/May/2025 11:54:13] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:54:13,798 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:54:13,798 INFO: 127.0.0.1 - - [25/May/2025 11:54:13] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:58:26,173 INFO:  * Detected change in 'C:\\xampp\\htdocs\\health_main_secure_111\\main.py', reloading
+2025-05-25 11:58:26,259 INFO:  * Restarting with stat
+2025-05-25 11:58:26,946 WARNING:  * Debugger is active!
+2025-05-25 11:58:26,952 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:58:33,762 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on https://127.0.0.1:5000
+2025-05-25 11:58:33,762 INFO: [33mPress CTRL+C to quit[0m
+2025-05-25 11:58:33,762 INFO:  * Restarting with stat
+2025-05-25 11:58:34,605 WARNING:  * Debugger is active!
+2025-05-25 11:58:34,614 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:58:40,820 INFO: 127.0.0.1 - - [25/May/2025 11:58:40] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 11:58:40,920 INFO: 127.0.0.1 - - [25/May/2025 11:58:40] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 11:58:40,927 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:58:40,927 INFO: 127.0.0.1 - - [25/May/2025 11:58:40] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:58:40,946 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:58:40,946 INFO: 127.0.0.1 - - [25/May/2025 11:58:40] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:58:53,226 INFO: Patient login attempt for username: laila
+2025-05-25 11:58:53,322 INFO: Database connection successful
+2025-05-25 11:58:53,338 INFO: 127.0.0.1 - - [25/May/2025 11:58:53] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-05-25 11:58:53,405 INFO: 127.0.0.1 - - [25/May/2025 11:58:53] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-05-25 11:58:53,416 INFO: 127.0.0.1 - - [25/May/2025 11:58:53] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-05-25 11:58:53,440 INFO: 127.0.0.1 - - [25/May/2025 11:58:53] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=RIODYZ5JERx8AGnAINAA HTTP/1.1" 200 -
+2025-05-25 11:59:42,920 INFO:  * Detected change in 'C:\\xampp\\htdocs\\health_main_secure_111\\main.py', reloading
+2025-05-25 11:59:42,972 INFO:  * Restarting with stat
+2025-05-25 11:59:43,771 WARNING:  * Debugger is active!
+2025-05-25 11:59:43,771 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:59:46,820 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on https://127.0.0.1:5000
+2025-05-25 11:59:46,821 INFO: [33mPress CTRL+C to quit[0m
+2025-05-25 11:59:46,824 INFO:  * Restarting with stat
+2025-05-25 11:59:47,600 WARNING:  * Debugger is active!
+2025-05-25 11:59:47,603 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 11:59:52,103 INFO: 127.0.0.1 - - [25/May/2025 11:59:52] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 11:59:52,185 INFO: 127.0.0.1 - - [25/May/2025 11:59:52] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 11:59:52,185 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:59:52,185 INFO: 127.0.0.1 - - [25/May/2025 11:59:52] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 11:59:52,204 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 11:59:52,204 INFO: 127.0.0.1 - - [25/May/2025 11:59:52] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 11:59:58,037 INFO: Patient login attempt for username: laila
+2025-05-25 11:59:58,141 INFO: Database connection successful
+2025-05-25 11:59:58,158 INFO: 127.0.0.1 - - [25/May/2025 11:59:58] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-05-25 11:59:58,208 INFO: 127.0.0.1 - - [25/May/2025 11:59:58] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-05-25 11:59:58,227 INFO: 127.0.0.1 - - [25/May/2025 11:59:58] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-05-25 11:59:58,254 INFO: 127.0.0.1 - - [25/May/2025 11:59:58] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=NS9dK3vDShtoSyz2AqP1 HTTP/1.1" 200 -
+2025-05-25 12:00:33,819 INFO:  * Detected change in 'C:\\xampp\\htdocs\\health_main_secure_111\\main.py', reloading
+2025-05-25 12:00:33,891 INFO:  * Restarting with stat
+2025-05-25 12:00:34,765 WARNING:  * Debugger is active!
+2025-05-25 12:00:34,769 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 12:00:37,822 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on https://127.0.0.1:5000
+2025-05-25 12:00:37,822 INFO: [33mPress CTRL+C to quit[0m
+2025-05-25 12:00:37,825 INFO:  * Restarting with stat
+2025-05-25 12:00:38,649 WARNING:  * Debugger is active!
+2025-05-25 12:00:38,659 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 12:00:42,918 INFO: 127.0.0.1 - - [25/May/2025 12:00:42] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 12:00:42,992 INFO: 127.0.0.1 - - [25/May/2025 12:00:42] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 12:00:43,034 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:00:43,034 INFO: 127.0.0.1 - - [25/May/2025 12:00:43] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:00:43,034 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:00:43,044 INFO: 127.0.0.1 - - [25/May/2025 12:00:43] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:00:47,898 INFO: Patient login attempt for username: laila
+2025-05-25 12:00:47,976 INFO: Database connection successful
+2025-05-25 12:00:47,992 INFO: 127.0.0.1 - - [25/May/2025 12:00:47] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-05-25 12:00:48,079 INFO: 127.0.0.1 - - [25/May/2025 12:00:48] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-05-25 12:00:48,084 INFO: 127.0.0.1 - - [25/May/2025 12:00:48] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-05-25 12:00:48,109 INFO: 127.0.0.1 - - [25/May/2025 12:00:48] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=zBiv0loMDROSveV5qJt6 HTTP/1.1" 200 -
+2025-05-25 12:02:15,100 INFO:  * Detected change in 'C:\\xampp\\htdocs\\health_main_secure_111\\main.py', reloading
+2025-05-25 12:02:15,171 INFO:  * Restarting with stat
+2025-05-25 12:02:16,041 WARNING:  * Debugger is active!
+2025-05-25 12:02:16,041 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 12:02:28,027 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on https://127.0.0.1:5000
+2025-05-25 12:02:28,027 INFO: [33mPress CTRL+C to quit[0m
+2025-05-25 12:02:28,027 INFO:  * Restarting with stat
+2025-05-25 12:02:28,840 WARNING:  * Debugger is active!
+2025-05-25 12:02:28,840 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 12:02:32,872 INFO: 127.0.0.1 - - [25/May/2025 12:02:32] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 12:02:32,951 INFO: 127.0.0.1 - - [25/May/2025 12:02:32] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:02:32,964 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:02:32,964 INFO: 127.0.0.1 - - [25/May/2025 12:02:32] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:02:32,971 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:02:32,973 INFO: 127.0.0.1 - - [25/May/2025 12:02:32] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:02:34,244 INFO: 127.0.0.1 - - [25/May/2025 12:02:34] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 12:02:34,254 INFO: 127.0.0.1 - - [25/May/2025 12:02:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:02:34,269 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:02:34,269 INFO: 127.0.0.1 - - [25/May/2025 12:02:34] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:02:34,484 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:02:34,484 INFO: 127.0.0.1 - - [25/May/2025 12:02:34] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:02:40,623 INFO: Patient login attempt for username: laila
+2025-05-25 12:02:40,716 INFO: Database connection successful
+2025-05-25 12:02:40,881 INFO: Patient login successful for laila
+2025-05-25 12:02:40,883 INFO: 127.0.0.1 - - [25/May/2025 12:02:40] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-05-25 12:02:40,887 INFO: Database connection successful
+2025-05-25 12:02:40,887 ERROR: Error loading patient page: 1054 (42S22): Unknown column 'specialty' in 'field list'
+2025-05-25 12:02:40,887 INFO: 127.0.0.1 - - [25/May/2025 12:02:40] "[32mGET /patient HTTP/1.1[0m" 302 -
+2025-05-25 12:02:40,900 INFO: 127.0.0.1 - - [25/May/2025 12:02:40] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 12:02:40,955 INFO: 127.0.0.1 - - [25/May/2025 12:02:40] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 12:02:40,959 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:02:40,960 INFO: 127.0.0.1 - - [25/May/2025 12:02:40] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:02:40,971 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:02:40,972 INFO: 127.0.0.1 - - [25/May/2025 12:02:40] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:03:14,169 INFO: 127.0.0.1 - - [25/May/2025 12:03:14] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 12:03:14,231 INFO: 127.0.0.1 - - [25/May/2025 12:03:14] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 12:03:14,238 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:03:14,239 INFO: 127.0.0.1 - - [25/May/2025 12:03:14] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:03:14,255 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:03:14,255 INFO: 127.0.0.1 - - [25/May/2025 12:03:14] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:03:14,268 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:03:14,268 INFO: 127.0.0.1 - - [25/May/2025 12:03:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-25 12:03:17,585 INFO: QR code request for username: a
+2025-05-25 12:03:17,585 INFO: Database connection successful
+2025-05-25 12:03:17,585 WARNING: No user or TOTP secret found for username: a
+2025-05-25 12:03:17,585 INFO: 127.0.0.1 - - [25/May/2025 12:03:17] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:03:19,145 INFO: QR code request for username: ad
+2025-05-25 12:03:19,159 INFO: Database connection successful
+2025-05-25 12:03:19,160 WARNING: No user or TOTP secret found for username: ad
+2025-05-25 12:03:19,161 INFO: 127.0.0.1 - - [25/May/2025 12:03:19] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:03:19,636 INFO: QR code request for username: adm
+2025-05-25 12:03:19,636 INFO: Database connection successful
+2025-05-25 12:03:19,636 WARNING: No user or TOTP secret found for username: adm
+2025-05-25 12:03:19,636 INFO: 127.0.0.1 - - [25/May/2025 12:03:19] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:03:19,921 INFO: QR code request for username: admi
+2025-05-25 12:03:19,930 INFO: Database connection successful
+2025-05-25 12:03:19,930 WARNING: No user or TOTP secret found for username: admi
+2025-05-25 12:03:19,930 INFO: 127.0.0.1 - - [25/May/2025 12:03:19] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:03:20,215 INFO: QR code request for username: admin
+2025-05-25 12:03:20,215 INFO: Database connection successful
+2025-05-25 12:03:20,215 WARNING: No user or TOTP secret found for username: admin
+2025-05-25 12:03:20,215 INFO: 127.0.0.1 - - [25/May/2025 12:03:20] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:03:21,066 INFO: QR code request for username: admin1
+2025-05-25 12:03:21,066 INFO: Database connection successful
+2025-05-25 12:03:21,066 WARNING: No user or TOTP secret found for username: admin1
+2025-05-25 12:03:21,066 INFO: 127.0.0.1 - - [25/May/2025 12:03:21] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:03:21,366 INFO: QR code request for username: admin11
+2025-05-25 12:03:21,366 INFO: Database connection successful
+2025-05-25 12:03:21,366 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:admin11?secret=F36U6ZVJQVNTBKP2&issuer=Secure%20Health
+2025-05-25 12:03:21,429 INFO: QR code generated successfully for admin11
+2025-05-25 12:03:21,429 INFO: 127.0.0.1 - - [25/May/2025 12:03:21] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 12:03:42,755 INFO: Admin/Doctor login attempt for username: admin11
+2025-05-25 12:03:42,763 INFO: Database connection successful
+2025-05-25 12:03:42,774 INFO: Admin/Doctor login successful for admin11
+2025-05-25 12:03:42,774 INFO: 127.0.0.1 - - [25/May/2025 12:03:42] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 12:03:42,781 INFO: Database connection successful
+2025-05-25 12:03:42,822 INFO: 127.0.0.1 - - [25/May/2025 12:03:42] "GET /admin HTTP/1.1" 200 -
+2025-05-25 12:03:42,903 INFO: 127.0.0.1 - - [25/May/2025 12:03:42] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:03:42,911 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:03:42,911 INFO: 127.0.0.1 - - [25/May/2025 12:03:42] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:03:42,937 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:03:42,939 INFO: 127.0.0.1 - - [25/May/2025 12:03:42] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:03:42,957 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:03:42,957 INFO: 127.0.0.1 - - [25/May/2025 12:03:42] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:04:14,447 INFO: Database connection successful
+2025-05-25 12:04:14,447 INFO: 127.0.0.1 - - [25/May/2025 12:04:14] "GET /admin HTTP/1.1" 200 -
+2025-05-25 12:04:14,495 INFO: 127.0.0.1 - - [25/May/2025 12:04:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:04:14,499 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:04:14,500 INFO: 127.0.0.1 - - [25/May/2025 12:04:14] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:04:14,540 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:04:14,540 INFO: 127.0.0.1 - - [25/May/2025 12:04:14] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:09:11,785 INFO: Database connection successful
+2025-05-25 12:09:11,800 INFO: User ID 1 logged out
+2025-05-25 12:09:11,800 INFO: 127.0.0.1 - - [25/May/2025 12:09:11] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-05-25 12:09:11,820 INFO: 127.0.0.1 - - [25/May/2025 12:09:11] "GET / HTTP/1.1" 200 -
+2025-05-25 12:09:11,868 INFO: 127.0.0.1 - - [25/May/2025 12:09:11] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 12:09:11,873 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:09:11,874 INFO: 127.0.0.1 - - [25/May/2025 12:09:11] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:09:11,880 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:09:11,882 INFO: 127.0.0.1 - - [25/May/2025 12:09:11] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:09:15,838 INFO: 127.0.0.1 - - [25/May/2025 12:09:15] "GET /register HTTP/1.1" 200 -
+2025-05-25 12:09:15,900 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:09:15,901 INFO: 127.0.0.1 - - [25/May/2025 12:09:15] "[33mGET /static/css/styles.css HTTP/1.1[0m" 404 -
+2025-05-25 12:09:55,622 INFO: Database connection successful
+2025-05-25 12:09:55,637 INFO: New patient registered: ahd
+2025-05-25 12:09:55,639 INFO: 127.0.0.1 - - [25/May/2025 12:09:55] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-05-25 12:09:55,654 INFO: 127.0.0.1 - - [25/May/2025 12:09:55] "GET / HTTP/1.1" 200 -
+2025-05-25 12:09:55,731 INFO: 127.0.0.1 - - [25/May/2025 12:09:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:09:55,747 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:09:55,751 INFO: 127.0.0.1 - - [25/May/2025 12:09:55] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:09:55,753 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:09:55,755 INFO: 127.0.0.1 - - [25/May/2025 12:09:55] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:10:09,480 INFO: Patient login attempt for username: ahd
+2025-05-25 12:10:09,480 INFO: Database connection successful
+2025-05-25 12:10:09,495 WARNING: Patient login failed for ahd
+2025-05-25 12:10:09,498 INFO: 127.0.0.1 - - [25/May/2025 12:10:09] "POST / HTTP/1.1" 200 -
+2025-05-25 12:10:09,556 INFO: 127.0.0.1 - - [25/May/2025 12:10:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:10:09,556 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:10:09,556 INFO: 127.0.0.1 - - [25/May/2025 12:10:09] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:10:09,579 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:10:09,579 INFO: 127.0.0.1 - - [25/May/2025 12:10:09] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:11:43,222 INFO: 127.0.0.1 - - [25/May/2025 12:11:43] "GET /register HTTP/1.1" 200 -
+2025-05-25 12:11:43,280 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:11:43,281 INFO: 127.0.0.1 - - [25/May/2025 12:11:43] "[33mGET /static/css/styles.css HTTP/1.1[0m" 404 -
+2025-05-25 12:11:45,689 INFO: 127.0.0.1 - - [25/May/2025 12:11:45] "GET / HTTP/1.1" 200 -
+2025-05-25 12:11:45,737 INFO: 127.0.0.1 - - [25/May/2025 12:11:45] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:11:45,749 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:11:45,749 INFO: 127.0.0.1 - - [25/May/2025 12:11:45] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:11:45,760 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:11:45,762 INFO: 127.0.0.1 - - [25/May/2025 12:11:45] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:11:47,145 INFO: 127.0.0.1 - - [25/May/2025 12:11:47] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 12:11:47,179 INFO: 127.0.0.1 - - [25/May/2025 12:11:47] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:11:47,200 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:11:47,200 INFO: 127.0.0.1 - - [25/May/2025 12:11:47] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:11:47,207 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:11:47,207 INFO: 127.0.0.1 - - [25/May/2025 12:11:47] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:11:50,777 INFO: QR code request for username: \u0634
+2025-05-25 12:11:50,777 INFO: Database connection successful
+2025-05-25 12:11:50,777 WARNING: No user or TOTP secret found for username: \u0634
+2025-05-25 12:11:50,777 INFO: 127.0.0.1 - - [25/May/2025 12:11:50] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:51,062 INFO: QR code request for username: \u0634\u064a
+2025-05-25 12:11:51,062 INFO: Database connection successful
+2025-05-25 12:11:51,067 WARNING: No user or TOTP secret found for username: \u0634\u064a
+2025-05-25 12:11:51,067 INFO: 127.0.0.1 - - [25/May/2025 12:11:51] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:51,592 INFO: QR code request for username: \u0634\u064a\u0629
+2025-05-25 12:11:51,592 INFO: Database connection successful
+2025-05-25 12:11:51,592 WARNING: No user or TOTP secret found for username: \u0634\u064a\u0629
+2025-05-25 12:11:51,592 INFO: 127.0.0.1 - - [25/May/2025 12:11:51] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:51,926 INFO: QR code request for username: \u0634\u064a\u0629\u0647
+2025-05-25 12:11:51,926 INFO: Database connection successful
+2025-05-25 12:11:51,926 WARNING: No user or TOTP secret found for username: \u0634\u064a\u0629\u0647
+2025-05-25 12:11:51,926 INFO: 127.0.0.1 - - [25/May/2025 12:11:51] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:52,141 INFO: QR code request for username: \u0634\u064a\u0629\u0647\u0649
+2025-05-25 12:11:52,146 INFO: Database connection successful
+2025-05-25 12:11:52,146 WARNING: No user or TOTP secret found for username: \u0634\u064a\u0629\u0647\u0649
+2025-05-25 12:11:52,146 INFO: 127.0.0.1 - - [25/May/2025 12:11:52] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:52,999 INFO: QR code request for username: \u0634\u064a\u0629\u0647
+2025-05-25 12:11:52,999 INFO: Database connection successful
+2025-05-25 12:11:52,999 WARNING: No user or TOTP secret found for username: \u0634\u064a\u0629\u0647
+2025-05-25 12:11:52,999 INFO: 127.0.0.1 - - [25/May/2025 12:11:52] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:53,162 INFO: QR code request for username: \u0634\u064a\u0629
+2025-05-25 12:11:53,162 INFO: Database connection successful
+2025-05-25 12:11:53,162 WARNING: No user or TOTP secret found for username: \u0634\u064a\u0629
+2025-05-25 12:11:53,162 INFO: 127.0.0.1 - - [25/May/2025 12:11:53] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:53,321 INFO: QR code request for username: \u0634\u064a
+2025-05-25 12:11:53,337 INFO: Database connection successful
+2025-05-25 12:11:53,338 WARNING: No user or TOTP secret found for username: \u0634\u064a
+2025-05-25 12:11:53,338 INFO: 127.0.0.1 - - [25/May/2025 12:11:53] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:53,491 INFO: QR code request for username: \u0634
+2025-05-25 12:11:53,491 INFO: Database connection successful
+2025-05-25 12:11:53,491 WARNING: No user or TOTP secret found for username: \u0634
+2025-05-25 12:11:53,491 INFO: 127.0.0.1 - - [25/May/2025 12:11:53] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:54,695 INFO: QR code request for username: a
+2025-05-25 12:11:54,695 INFO: Database connection successful
+2025-05-25 12:11:54,695 WARNING: No user or TOTP secret found for username: a
+2025-05-25 12:11:54,695 INFO: 127.0.0.1 - - [25/May/2025 12:11:54] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:54,982 INFO: QR code request for username: ad
+2025-05-25 12:11:54,982 INFO: Database connection successful
+2025-05-25 12:11:54,982 WARNING: No user or TOTP secret found for username: ad
+2025-05-25 12:11:54,982 INFO: 127.0.0.1 - - [25/May/2025 12:11:54] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:55,370 INFO: QR code request for username: adm
+2025-05-25 12:11:55,373 INFO: Database connection successful
+2025-05-25 12:11:55,373 WARNING: No user or TOTP secret found for username: adm
+2025-05-25 12:11:55,376 INFO: 127.0.0.1 - - [25/May/2025 12:11:55] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:55,635 INFO: QR code request for username: admi
+2025-05-25 12:11:55,639 INFO: Database connection successful
+2025-05-25 12:11:55,639 WARNING: No user or TOTP secret found for username: admi
+2025-05-25 12:11:55,639 INFO: 127.0.0.1 - - [25/May/2025 12:11:55] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:55,895 INFO: QR code request for username: admin
+2025-05-25 12:11:55,895 INFO: Database connection successful
+2025-05-25 12:11:55,895 WARNING: No user or TOTP secret found for username: admin
+2025-05-25 12:11:55,904 INFO: 127.0.0.1 - - [25/May/2025 12:11:55] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:56,541 INFO: QR code request for username: admin1
+2025-05-25 12:11:56,541 INFO: Database connection successful
+2025-05-25 12:11:56,541 WARNING: No user or TOTP secret found for username: admin1
+2025-05-25 12:11:56,541 INFO: 127.0.0.1 - - [25/May/2025 12:11:56] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:11:56,714 INFO: QR code request for username: admin11
+2025-05-25 12:11:56,714 INFO: Database connection successful
+2025-05-25 12:11:56,714 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:admin11?secret=F36U6ZVJQVNTBKP2&issuer=Secure%20Health
+2025-05-25 12:11:56,747 INFO: QR code generated successfully for admin11
+2025-05-25 12:11:56,747 INFO: 127.0.0.1 - - [25/May/2025 12:11:56] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 12:12:12,370 INFO: Admin/Doctor login attempt for username: admin11
+2025-05-25 12:12:12,374 INFO: Database connection successful
+2025-05-25 12:12:12,381 INFO: Admin/Doctor login successful for admin11
+2025-05-25 12:12:12,382 INFO: 127.0.0.1 - - [25/May/2025 12:12:12] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 12:12:12,393 INFO: Database connection successful
+2025-05-25 12:12:12,393 INFO: 127.0.0.1 - - [25/May/2025 12:12:12] "GET /admin HTTP/1.1" 200 -
+2025-05-25 12:12:12,472 INFO: 127.0.0.1 - - [25/May/2025 12:12:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:12:12,478 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:12:12,478 INFO: 127.0.0.1 - - [25/May/2025 12:12:12] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:12:12,486 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:12:12,486 INFO: 127.0.0.1 - - [25/May/2025 12:12:12] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:12:12,511 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:12:12,513 INFO: 127.0.0.1 - - [25/May/2025 12:12:12] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:12:32,989 INFO: Database connection successful
+2025-05-25 12:12:32,998 INFO: 127.0.0.1 - - [25/May/2025 12:12:32] "GET /admin?export_perm_logs=true HTTP/1.1" 200 -
+2025-05-25 12:12:46,477 INFO: Database connection successful
+2025-05-25 12:12:46,484 INFO: User ID 1 logged out
+2025-05-25 12:12:46,484 INFO: 127.0.0.1 - - [25/May/2025 12:12:46] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-05-25 12:12:46,499 INFO: 127.0.0.1 - - [25/May/2025 12:12:46] "GET / HTTP/1.1" 200 -
+2025-05-25 12:12:46,554 INFO: 127.0.0.1 - - [25/May/2025 12:12:46] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 12:12:46,563 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:12:46,563 INFO: 127.0.0.1 - - [25/May/2025 12:12:46] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:12:46,574 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:12:46,576 INFO: 127.0.0.1 - - [25/May/2025 12:12:46] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:12:46,580 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:12:46,580 INFO: 127.0.0.1 - - [25/May/2025 12:12:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-25 12:13:00,972 INFO: Patient login attempt for username: ahd
+2025-05-25 12:13:00,972 INFO: Database connection successful
+2025-05-25 12:13:00,989 INFO: Patient login successful for ahd
+2025-05-25 12:13:00,989 INFO: 127.0.0.1 - - [25/May/2025 12:13:00] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-05-25 12:13:01,024 INFO: Database connection successful
+2025-05-25 12:13:01,024 ERROR: Error loading patient page: 1054 (42S22): Unknown column 'specialty' in 'field list'
+2025-05-25 12:13:01,024 INFO: 127.0.0.1 - - [25/May/2025 12:13:01] "[32mGET /patient HTTP/1.1[0m" 302 -
+2025-05-25 12:13:01,040 INFO: 127.0.0.1 - - [25/May/2025 12:13:01] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 12:13:01,128 INFO: 127.0.0.1 - - [25/May/2025 12:13:01] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 12:13:01,128 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:13:01,134 INFO: 127.0.0.1 - - [25/May/2025 12:13:01] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:13:01,145 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:13:01,146 INFO: 127.0.0.1 - - [25/May/2025 12:13:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-25 12:13:01,148 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:13:01,148 INFO: 127.0.0.1 - - [25/May/2025 12:13:01] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:15:26,270 INFO:  * Detected change in 'C:\\xampp\\htdocs\\health_main_secure_111\\main.py', reloading
+2025-05-25 12:15:26,334 INFO:  * Restarting with stat
+2025-05-25 12:15:27,146 WARNING:  * Debugger is active!
+2025-05-25 12:15:27,146 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 12:15:31,526 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on https://127.0.0.1:5000
+2025-05-25 12:15:31,527 INFO: [33mPress CTRL+C to quit[0m
+2025-05-25 12:15:31,530 INFO:  * Restarting with stat
+2025-05-25 12:15:32,323 WARNING:  * Debugger is active!
+2025-05-25 12:15:32,323 INFO:  * Debugger PIN: 397-238-538
+2025-05-25 12:15:36,309 INFO: 127.0.0.1 - - [25/May/2025 12:15:36] "GET /?error=Error:+1054+(42S22):+Unknown+column+'specialty'+in+'field+list' HTTP/1.1" 200 -
+2025-05-25 12:15:36,409 INFO: 127.0.0.1 - - [25/May/2025 12:15:36] "GET /static/styles.css HTTP/1.1" 200 -
+2025-05-25 12:15:36,409 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:15:36,426 INFO: 127.0.0.1 - - [25/May/2025 12:15:36] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:15:36,426 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:15:36,426 INFO: 127.0.0.1 - - [25/May/2025 12:15:36] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:15:43,514 INFO: Patient login attempt for username: ahd
+2025-05-25 12:15:43,614 INFO: Database connection successful
+2025-05-25 12:15:43,802 INFO: Patient login successful for ahd
+2025-05-25 12:15:43,802 INFO: 127.0.0.1 - - [25/May/2025 12:15:43] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-05-25 12:15:43,802 INFO: Database connection successful
+2025-05-25 12:15:43,833 INFO: 127.0.0.1 - - [25/May/2025 12:15:43] "GET /patient HTTP/1.1" 200 -
+2025-05-25 12:15:43,895 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:15:43,895 INFO: 127.0.0.1 - - [25/May/2025 12:15:43] "[33mGET /static/css/styles.css HTTP/1.1[0m" 404 -
+2025-05-25 12:17:46,920 INFO: 127.0.0.1 - - [25/May/2025 12:17:46] "GET /admin_doctor_login HTTP/1.1" 200 -
+2025-05-25 12:17:46,974 INFO: 127.0.0.1 - - [25/May/2025 12:17:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:17:46,982 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:17:46,983 INFO: 127.0.0.1 - - [25/May/2025 12:17:46] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:17:46,998 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:17:47,000 INFO: 127.0.0.1 - - [25/May/2025 12:17:47] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:17:49,739 INFO: QR code request for username: \u0634
+2025-05-25 12:17:49,739 INFO: Database connection successful
+2025-05-25 12:17:49,739 WARNING: No user or TOTP secret found for username: \u0634
+2025-05-25 12:17:49,739 INFO: 127.0.0.1 - - [25/May/2025 12:17:49] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:17:51,810 INFO: QR code request for username: a
+2025-05-25 12:17:51,819 INFO: Database connection successful
+2025-05-25 12:17:51,820 WARNING: No user or TOTP secret found for username: a
+2025-05-25 12:17:51,821 INFO: 127.0.0.1 - - [25/May/2025 12:17:51] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:17:52,127 INFO: QR code request for username: ad
+2025-05-25 12:17:52,127 INFO: Database connection successful
+2025-05-25 12:17:52,127 WARNING: No user or TOTP secret found for username: ad
+2025-05-25 12:17:52,127 INFO: 127.0.0.1 - - [25/May/2025 12:17:52] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:17:52,574 INFO: QR code request for username: adm
+2025-05-25 12:17:52,576 INFO: Database connection successful
+2025-05-25 12:17:52,576 WARNING: No user or TOTP secret found for username: adm
+2025-05-25 12:17:52,576 INFO: 127.0.0.1 - - [25/May/2025 12:17:52] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:17:52,869 INFO: QR code request for username: admi
+2025-05-25 12:17:52,869 INFO: Database connection successful
+2025-05-25 12:17:52,869 WARNING: No user or TOTP secret found for username: admi
+2025-05-25 12:17:52,869 INFO: 127.0.0.1 - - [25/May/2025 12:17:52] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:17:53,139 INFO: QR code request for username: admin
+2025-05-25 12:17:53,139 INFO: Database connection successful
+2025-05-25 12:17:53,139 WARNING: No user or TOTP secret found for username: admin
+2025-05-25 12:17:53,139 INFO: 127.0.0.1 - - [25/May/2025 12:17:53] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:17:53,979 INFO: QR code request for username: admin1
+2025-05-25 12:17:53,979 INFO: Database connection successful
+2025-05-25 12:17:53,979 WARNING: No user or TOTP secret found for username: admin1
+2025-05-25 12:17:53,979 INFO: 127.0.0.1 - - [25/May/2025 12:17:53] "[33mPOST /get_qr HTTP/1.1[0m" 404 -
+2025-05-25 12:17:54,195 INFO: QR code request for username: admin11
+2025-05-25 12:17:54,196 INFO: Database connection successful
+2025-05-25 12:17:54,196 DEBUG: TOTP URI generated: otpauth://totp/Secure%20Health:admin11?secret=F36U6ZVJQVNTBKP2&issuer=Secure%20Health
+2025-05-25 12:17:54,256 INFO: QR code generated successfully for admin11
+2025-05-25 12:17:54,256 INFO: 127.0.0.1 - - [25/May/2025 12:17:54] "POST /get_qr HTTP/1.1" 200 -
+2025-05-25 12:18:13,980 INFO: Admin/Doctor login attempt for username: admin11
+2025-05-25 12:18:13,986 INFO: Database connection successful
+2025-05-25 12:18:13,995 INFO: Admin/Doctor login successful for admin11
+2025-05-25 12:18:13,995 INFO: 127.0.0.1 - - [25/May/2025 12:18:13] "[32mPOST /admin_doctor_login HTTP/1.1[0m" 302 -
+2025-05-25 12:18:14,005 INFO: Database connection successful
+2025-05-25 12:18:14,036 INFO: 127.0.0.1 - - [25/May/2025 12:18:14] "GET /admin HTTP/1.1" 200 -
+2025-05-25 12:18:14,106 INFO: 127.0.0.1 - - [25/May/2025 12:18:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:18:14,114 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:18:14,116 INFO: 127.0.0.1 - - [25/May/2025 12:18:14] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:18:14,139 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:18:14,139 INFO: 127.0.0.1 - - [25/May/2025 12:18:14] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
+2025-05-25 12:18:14,150 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:18:14,153 INFO: 127.0.0.1 - - [25/May/2025 12:18:14] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:19:01,021 INFO: Database connection successful
+2025-05-25 12:19:01,040 INFO: User mohab added by admin
+2025-05-25 12:19:01,040 INFO: 127.0.0.1 - - [25/May/2025 12:19:01] "[32mPOST /add_user HTTP/1.1[0m" 302 -
+2025-05-25 12:19:01,040 INFO: Database connection successful
+2025-05-25 12:19:01,056 INFO: 127.0.0.1 - - [25/May/2025 12:19:01] "GET /admin HTTP/1.1" 200 -
+2025-05-25 12:19:01,119 INFO: 127.0.0.1 - - [25/May/2025 12:19:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-05-25 12:19:01,123 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:19:01,128 INFO: 127.0.0.1 - - [25/May/2025 12:19:01] "[33mGET /static/images/logo.png HTTP/1.1[0m" 404 -
+2025-05-25 12:19:01,129 ERROR: 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-05-25 12:19:01,142 INFO: 127.0.0.1 - - [25/May/2025 12:19:01] "[33mGET /images/img1.jpg HTTP/1.1[0m" 404 -
